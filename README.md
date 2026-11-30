@@ -10,7 +10,18 @@ If you use this dataset in your research, please cite the corresponding paper:
 
 Rogoz, AC., Ionescu, R.T., Anghel, AV. et al. A large-scale benchmark for evaluating large language models on medical question answering in Romanian. npj Digit. Med. 9, 268 (2026). https://doi.org/10.1038/s41746-026-02465-0
 
-
+```
+@article{rogoz2026large,
+  title={A large-scale benchmark for evaluating large language models on medical question answering in Romanian},
+  author={Rogoz, Ana-Cristina and Ionescu, Radu Tudor and Anghel, Alexandra-Valentina and Antone-Iordache, Ionu{\c{t}}-Lucian and Coniac, Simona and Ionescu, Andreea Iuliana},
+  journal={NPJ Digital Medicine},
+  volume={9},
+  number={1},
+  pages={268},
+  year={2026},
+  publisher={Nature Publishing Group UK, London}
+}
+```
 
 # 📑 Table of Contents
 <a name = "tabel_of_contents"></a>
