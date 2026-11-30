@@ -12,7 +12,7 @@ Rogoz, AC., Ionescu, R.T., Anghel, AV. et al. A large-scale benchmark for evalua
 
 ```
 @article{rogoz2026large,
-  title={A large-scale benchmark for evaluating large language models on medical question answering in Romanian},
+  title="{A large-scale benchmark for evaluating large language models on medical question answering in Romanian}",
   author={Rogoz, Ana-Cristina and Ionescu, Radu Tudor and Anghel, Alexandra-Valentina and Antone-Iordache, Ionu{\c{t}}-Lucian and Coniac, Simona and Ionescu, Andreea Iuliana},
   journal={NPJ Digital Medicine},
   volume={9},
